@@ -15,7 +15,7 @@ Welcome to the Keklgar.github.io wiki!
 Исходные данные.
 
 Имеется некоторая организационно-техническая система указанной ниже структуры:
-![](https://docviewer.yandex.ru/view/275618045/htmlimage?id=1a8m-2r2s85yqdf8i62dro3zw8vdte76d2qkv9ayo00m560984vydrphpr8f24nbjtw1b6wmh8m169zzfvnomnur9obzak68bxfhwlss&name=image-tJI65anHKoSLAMlxhb.png&dsid=50639a99efd608d38ecf430714082c4c)
+![html](https://github.com/Keklgar/keklgar.github.io/raw/master/htmlimage.png)
 
 I1 – общий поток входа
 
