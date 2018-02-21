@@ -28,6 +28,6 @@ P1 – общий поток персонала
 M1 – общий поток оборудования
 
 Модель уровня 1 декомпозирована из контекстной диаграммы следующим образом:
-![html1](https://github.com/Keklgar/keklgar.github.io/raw/master/htmlimage(1).png)
+![html1](https://github.com/Keklgar/keklgar.github.io/raw/master/htmlimage1.png)
 
 **Вариант задачи № **
