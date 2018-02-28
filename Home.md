@@ -32,4 +32,4 @@ M1 – общий поток оборудования
 
 <br/>**Вариант задачи № 1**
 <br/>Преобразовать блоки (activities) F1, F2, F3 к виду диаграммы классов UML (с параметрическими методами)
-![O1](https://github.com/Keklgar/keklgar.github.io/raw/master/O1.png)
+![O1](https://github.com/Keklgar/keklgar.github.io/raw/master/O1.PNG)
